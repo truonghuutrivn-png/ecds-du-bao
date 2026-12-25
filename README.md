@@ -1,2 +1,28 @@
-# ecds-du-bao
-Phần mềm đánh giá nguy cơ và dự báo dịch cho trạm y tế xã, phường
+# ECDS Dự báo dịch
+
+Phần mềm Windows đánh giá nguy cơ và dự báo dịch bệnh truyền nhiễm cho trạm y tế xã, phường.
+
+## [⬇ Tải bộ cài mới nhất](https://github.com/truonghuutrivn-png/ecds-du-bao/releases/latest/download/ECDS_DuBao_CaiDat.exe)
+
+Chạy trên Windows 10 và 11. Từ bản 4.2.0, phần mềm tự báo và cài phiên bản mới.
+
+### Cài đặt
+1. Tải và chạy `ECDS_DuBao_CaiDat.exe`.
+2. Phần mềm chưa có chứng thư số nên Windows có thể cảnh báo. Chỉ cài file tải từ trang này: chọn **More info** → **Run anyway**.
+3. Mở phần mềm và đăng nhập bằng tài khoản ECDS của đơn vị. Tên đơn vị được nhận tự động.
+
+### Chức năng chính
+- Đường cong chuẩn, ngưỡng cảnh báo và dự báo sốt xuất huyết, tay chân miệng.
+- Phát hiện ổ dịch, danh sách việc cần làm, báo cáo.
+- Lấy ca bệnh từ ECDS trong phạm vi quyền của tài khoản, đã ẩn danh trước khi lưu trên máy.
+- Có sẵn số ca sốt xuất huyết theo tháng 2016–2025 của 103 xã, phường TP Cần Thơ, dân số và tên xã cũ của các xã, phường cả nước.
+
+### Lưu ý
+- Đây không phải phần mềm chính thức của Bộ Y tế hay của hệ thống ECDS. Kết quả dự báo cần cán bộ chuyên môn kiểm tra.
+- Dân số có sẵn lấy theo nghị quyết sắp xếp xã năm 2025, có thể khác số trạm đang quản lý.
+- Mật khẩu ECDS được mã hóa trên máy người dùng.
+
+### Góp ý, báo lỗi
+Trong phần mềm, bấm **Góp ý, báo lỗi** ở góc dưới bên trái. Không gửi thông tin bệnh nhân.
+
+Danh mục xã, phường: [Địa Chỉ Việt](https://diachiviet.com/du-lieu-mo/), giấy phép CC BY 4.0.
