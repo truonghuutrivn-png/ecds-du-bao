@@ -1,0 +1,10 @@
+Nguồn của ap.json (danh sách ấp, khu vực, thôn) và phần dân số cập nhật trong xa_phuong.json. Thu thập ngày 25/12/2026.
+
+1. Wikipedia tiếng Việt, mục Hành chính của bài về từng xã, phường (https://vi.wikipedia.org). Giấy phép CC BY-SA 4.0:
+   https://creativecommons.org/licenses/by-sa/4.0/deed.vi
+   Đã chỉnh: chỉ trích tên ấp, số hộ, số dân; bỏ các bài có số ấp không khớp danh sách.
+2. TP Cần Thơ: Phương án tổng thể sắp xếp, tổ chức lại ấp, khu vực năm 2026 của UBND thành phố (đăng trên longbinh.cantho.gov.vn);
+   nghị quyết, thông báo trên cổng thông tin của các xã, phường; Báo Cần Thơ (baocantho.com.vn).
+
+ap.json được chia sẻ theo CC BY-SA 4.0.
+"c": 1 = đã khớp số ấp trước và sau sắp xếp hoặc theo nghị quyết của xã, phường; phần mềm dùng tự động. Các mục khác chỉ là gợi ý.
