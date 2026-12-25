@@ -16,13 +16,15 @@ Chạy trên Windows 10 và 11. Từ bản 4.2.0, phần mềm tự báo và cà
 - Phát hiện ổ dịch, danh sách việc cần làm, báo cáo.
 - Lấy ca bệnh từ ECDS trong phạm vi quyền của tài khoản, đã ẩn danh trước khi lưu trên máy.
 - Có sẵn số ca sốt xuất huyết theo tháng 2016–2025 của 103 xã, phường TP Cần Thơ, dân số và tên xã cũ của các xã, phường cả nước.
+- Có bảng gộp ấp cũ vào ấp mới năm 2026 của 58 xã, phường TP Cần Thơ và danh sách ấp, thôn của khoảng 1.900 xã, phường khác. Danh mục tự cập nhật qua mạng.
 
 ### Lưu ý
 - Đây không phải phần mềm chính thức của Bộ Y tế hay của hệ thống ECDS. Kết quả dự báo cần cán bộ chuyên môn kiểm tra.
-- Dân số có sẵn lấy theo nghị quyết sắp xếp xã năm 2025, có thể khác số trạm đang quản lý.
+- Danh sách ấp, thôn ngoài Cần Thơ có thể còn theo trước đợt sắp xếp giữa năm 2026: kiểm tra lại trước khi dùng.
+- Dân số có sẵn phần lớn lấy theo nghị quyết sắp xếp xã năm 2025, có thể khác số trạm đang quản lý.
 - Mật khẩu ECDS được mã hóa trên máy người dùng.
 
 ### Góp ý, báo lỗi
 Trong phần mềm, bấm **Góp ý, báo lỗi** ở góc dưới bên trái. Không gửi thông tin bệnh nhân.
 
-Danh mục xã, phường: [Địa Chỉ Việt](https://diachiviet.com/du-lieu-mo/), giấy phép CC BY 4.0.
+Danh mục xã, phường: [Địa Chỉ Việt](https://diachiviet.com/du-lieu-mo/), giấy phép CC BY 4.0. Danh sách ấp, thôn và một phần dân số: [Wikipedia tiếng Việt](https://vi.wikipedia.org), giấy phép [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); danh sách ấp trong thư mục `danh_muc` dùng cùng giấy phép này.
