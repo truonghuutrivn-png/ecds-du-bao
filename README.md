@@ -13,6 +13,7 @@ Chạy trên Windows 10 và 11. Từ bản 4.2.0, phần mềm tự báo và cà
 
 ### Chức năng chính
 - Đường cong chuẩn, ngưỡng cảnh báo và dự báo sốt xuất huyết, tay chân miệng.
+- Bản đồ ca bệnh, ổ dịch và bán kính xử lý; tiêu chí ổ dịch theo từng bệnh (sốt xuất huyết, tay chân miệng, sởi, rubella, bạch hầu).
 - Phát hiện ổ dịch, danh sách việc cần làm, báo cáo.
 - Lấy ca bệnh từ ECDS trong phạm vi quyền của tài khoản, đã ẩn danh trước khi lưu trên máy.
 - Có sẵn số ca sốt xuất huyết theo tháng 2016–2025 của 103 xã, phường TP Cần Thơ, dân số và tên xã cũ của các xã, phường cả nước.
@@ -22,7 +23,8 @@ Chạy trên Windows 10 và 11. Từ bản 4.2.0, phần mềm tự báo và cà
 - Đây không phải phần mềm chính thức của Bộ Y tế hay của hệ thống ECDS. Kết quả dự báo cần cán bộ chuyên môn kiểm tra.
 - Danh sách ấp, thôn ngoài Cần Thơ có thể còn theo trước đợt sắp xếp giữa năm 2026: kiểm tra lại trước khi dùng.
 - Dân số có sẵn phần lớn lấy theo nghị quyết sắp xếp xã năm 2025, có thể khác số trạm đang quản lý.
-- Mật khẩu ECDS được mã hóa trên máy người dùng.
+- Mật khẩu ECDS và vị trí ca bệnh được mã hóa trên máy người dùng.
+- Nền bản đồ: © OpenStreetMap contributors, SRTM; © OpenTopoMap (CC-BY-SA).
 
 ### Góp ý, báo lỗi
 Trong phần mềm, bấm **Góp ý, báo lỗi** ở góc dưới bên trái. Không gửi thông tin bệnh nhân.
