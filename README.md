@@ -2,6 +2,8 @@
 
 Phần mềm Windows đánh giá nguy cơ và dự báo dịch bệnh truyền nhiễm cho trạm y tế xã, phường.
 
+**Tác giả:** Thạc sĩ Trương Hữu Trí · Điện thoại: 0939 762 345
+
 ## [⬇ Tải bộ cài mới nhất](https://github.com/truonghuutrivn-png/ecds-du-bao/releases/latest/download/ECDS_DuBao_CaiDat.exe)
 
 Chạy trên Windows 10 và 11. Từ bản 4.2.0, phần mềm tự báo và cài phiên bản mới.
