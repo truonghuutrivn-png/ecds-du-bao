@@ -30,7 +30,8 @@ Chạy trên Windows 10 và 11. Từ bản 4.2.0, phần mềm tự báo và cà
 - Dân số có sẵn phần lớn lấy theo nghị quyết sắp xếp xã năm 2025, có thể khác số trạm đang quản lý.
 - Số tiền dự trù là số tham khảo: đơn vị đối chiếu văn bản và hỏi bộ phận tài chính trước khi trình ký.
 - Mật khẩu ECDS và vị trí ca bệnh được mã hóa trên máy người dùng.
-- Nền bản đồ: © OpenStreetMap contributors, SRTM; © OpenTopoMap (CC-BY-SA). Nhà dân: Microsoft Building Footprints (CDLA Permissive 2.0). Ranh giới xã: © OpenStreetMap contributors (ODbL 1.0), qua Overture Maps.
+- Bản đồ thể hiện quần đảo Hoàng Sa (TP. Đà Nẵng) và quần đảo Trường Sa (Khánh Hòa) của Việt Nam. Nền toàn quốc do phần mềm tự vẽ, không dùng để xác định địa giới; có thể dùng bản đồ nền của Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam nếu đơn vị có mã truy cập.
+- Ảnh nền khi phóng gần: © OpenStreetMap contributors, SRTM; © OpenTopoMap (CC-BY-SA). Nhà dân: Microsoft Building Footprints (CDLA Permissive 2.0). Ranh giới xã: © OpenStreetMap contributors (ODbL 1.0), qua Overture Maps. Các nước lân cận: Natural Earth.
 
 ### Góp ý, báo lỗi
 Trong phần mềm, bấm **Góp ý, báo lỗi** ở góc dưới bên trái. Không gửi thông tin bệnh nhân.
